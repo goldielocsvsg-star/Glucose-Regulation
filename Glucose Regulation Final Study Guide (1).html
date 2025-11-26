@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Mellitus & Metabolic Syndrome Study Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #667eea;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #764ba2;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            color: white;
+        }
+
+        .tab:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .tab.active {
+            transform: scale(1.05);
+        }
+
+        .tab:nth-child(1) { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .tab:nth-child(2) { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .tab:nth-child(3) { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .tab:nth-child(4) { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .tab:nth-child(5) { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+        .tab:nth-child(6) { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); color: #333; }
+        .tab:nth-child(7) { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #333; }
+        .tab:nth-child(8) { background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); color: #333; }
+        .tab:nth-child(9) { background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); color: #333; }
+
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-card {
+            margin: 25px 0;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-left: 6px solid;
+            transition: all 0.3s;
+        }
+
+        .section-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .section-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pink { background: linear-gradient(135deg, #ffeef8 0%, #ffe0f0 100%); border-color: #f093fb; }
+        .blue { background: linear-gradient(135deg, #e0f7ff 0%, #d0f0ff 100%); border-color: #4facfe; }
+        .green { background: linear-gradient(135deg, #e8fff0 0%, #d0ffe0 100%); border-color: #43e97b; }
+        .orange { background: linear-gradient(135deg, #fff5e6 0%, #ffe8cc 100%); border-color: #fa709a; }
+        .purple { background: linear-gradient(135deg, #f3e8ff 0%, #e8d5ff 100%); border-color: #764ba2; }
+        .teal { background: linear-gradient(135deg, #e0ffff 0%, #ccf5f5 100%); border-color: #30cfd0; }
+        .yellow { background: linear-gradient(135deg, #fff9e6 0%, #fff0cc 100%); border-color: #ffd700; }
+        .red { background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%); border-color: #ff6b6b; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        tr:hover {
+            background: #f8f9ff;
+        }
+
+        .bullet-list {
+            margin: 15px 0 15px 20px;
+        }
+
+        .bullet-list li {
+            margin: 8px 0;
+            padding-left: 10px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #fff9e6 0%, #ffedcc 100%);
+            border: 2px solid #ffd700;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            font-weight: 500;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%);
+            border: 2px solid #ff6b6b;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+
+        .emoji {
+            font-size: 1.3em;
+        }
+
+        .key-point {
+            display: inline-block;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin: 5px 5px 5px 0;
+            font-size: 0.9em;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .comparison-card {
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .comparison-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        .comparison-card h4 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        .t1dm { background: linear-gradient(135deg, #ffcdd2 0%, #ef9a9a 100%); }
+        .t2dm { background: linear-gradient(135deg, #bbdefb 0%, #90caf9 100%); }
+        .metsyn { background: linear-gradient(135deg, #fff9c4 0%, #fff59d 100%); }
+
+        .complication-card {
+            background: white;
+            border: 3px solid;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 15px 0;
+            transition: all 0.3s;
+        }
+
+        .complication-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .dka-card { border-color: #ff6b6b; }
+        .hhs-card { border-color: #4facfe; }
+
+        .insulin-timeline {
+            background: linear-gradient(135deg, #f3e8ff 0%, #e8d5ff 100%);
+            border: 3px solid #764ba2;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .hypo-hyper-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .hypo-card {
+            background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%);
+            border: 3px solid #ff6b6b;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .hyper-card {
+            background: linear-gradient(135deg, #e0f7ff 0%, #d0f0ff 100%);
+            border: 3px solid #4facfe;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hypo-hyper-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🩸 Diabetes Mellitus & Metabolic Syndrome</h1>
+        <p class="subtitle">Your Complete Nursing Study Guide</p>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showSection(0)">Types Comparison</button>
+            <button class="tab" onclick="showSection(1)">DKA vs HHS</button>
+            <button class="tab" onclick="showSection(2)">Chronic Complications</button>
+            <button class="tab" onclick="showSection(3)">Glycemic Control</button>
+            <button class="tab" onclick="showSection(4)">Insulin Types</button>
+            <button class="tab" onclick="showSection(5)">Oral Medications</button>
+            <button class="tab" onclick="showSection(6)">Med Comparison</button>
+            <button class="tab" onclick="showSection(7)">Hypo vs Hyper</button>
+            <button class="tab" onclick="showSection(8)">Nursing Priorities</button>
+        </div>
+
+        <!-- Section 1: Types Comparison -->
+        <div class="content-section active">
+            <div class="section-card pink">
+                <h3><span class="emoji">🔍</span> Similarities & Differences</h3>
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Type 1 DM</th>
+                        <th>Type 2 DM</th>
+                        <th>Metabolic Syndrome</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Onset</strong></td>
+                        <td>Sudden (childhood/adolescence)</td>
+                        <td>Gradual (usually after age 40)</td>
+                        <td>Gradual, often in adults with obesity</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Etiology</strong></td>
+                        <td>Autoimmune destruction of beta cells → no insulin</td>
+                        <td>Insulin resistance + ↓ insulin secretion</td>
+                        <td>Cluster: insulin resistance, HTN, hyperlipidemia, central obesity</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pathophysiology</strong></td>
+                        <td>Beta-cell destruction → absolute insulin deficiency → glucose can't enter cells → fat breakdown → ketones</td>
+                        <td>Insulin receptors become resistant → pancreas overproduces insulin → later exhaustion</td>
+                        <td>Central obesity → inflammation → insulin resistance, ↑ triglycerides, ↓ HDL, ↑ BP, ↑ fasting glucose</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Body Type</strong></td>
+                        <td>Lean</td>
+                        <td>Overweight or obese</td>
+                        <td>Overweight/obese (abdominal fat)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Treatment</strong></td>
+                        <td>Requires exogenous insulin</td>
+                        <td>Diet, exercise, oral meds, possibly insulin</td>
+                        <td>Weight loss, exercise, diet changes, lipid & BP control</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Key Complication</strong></td>
+                        <td>DKA</td>
+                        <td>HHS</td>
+                        <td>Progression to T2DM, atherosclerosis, CVD</td>
+                    </tr>
+                </table>
+
+                <div class="highlight-box">
+                    <strong>✨ Similarities:</strong> All can result in hyperglycemia, insulin dysregulation, and long-term vascular damage.
+                </div>
+            </div>
+
+            <div class="section-card blue">
+                <h3><span class="emoji">📊</span> Visual Comparison</h3>
+                <div class="comparison-grid">
+                    <div class="comparison-card t1dm">
+                        <h4>💉 Type 1 Diabetes</h4>
+                        <ul class="bullet-list">
+                            <li><strong>Age:</strong> Children/teens</li>
+                            <li><strong>Body:</strong> Thin/lean</li>
+                            <li><strong>Problem:</strong> NO insulin</li>
+                            <li><strong>Treatment:</strong> MUST have insulin</li>
+                            <li><strong>Crisis:</strong> DKA</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card t2dm">
+                        <h4>📊 Type 2 Diabetes</h4>
+                        <ul class="bullet-list">
+                            <li><strong>Age:</strong> Adults 40+</li>
+                            <li><strong>Body:</strong> Overweight</li>
+                            <li><strong>Problem:</strong> Insulin resistance</li>
+                            <li><strong>Treatment:</strong> Diet, pills, maybe insulin</li>
+                            <li><strong>Crisis:</strong> HHS</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card metsyn">
+                        <h4>⚡ Metabolic Syndrome</h4>
+                        <ul class="bullet-list">
+                            <li><strong>Age:</strong> Adults with obesity</li>
+                            <li><strong>Body:</strong> Central obesity</li>
+                            <li><strong>Problem:</strong> Multiple issues cluster</li>
+                            <li><strong>Treatment:</strong> Lifestyle changes</li>
+                            <li><strong>Risk:</strong> Develops into T2DM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 2: DKA vs HHS -->
+        <div class="content-section">
+            <div class="section-card red">
+                <h3><span class="emoji">🚨</span> Acute Complications</h3>
+                
+                <div class="complication-card dka-card">
+                    <h4>💥 Diabetic Ketoacidosis (DKA)</h4>
+                    <table>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Population</strong></td>
+                            <td>Type 1 DM (can occur in Type 2 with stress/infection)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Onset</strong></td>
+                            <td>Rapid (hours–days)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cause</strong></td>
+                            <td>No insulin → glucose can't enter cells → body breaks down fat → ketones accumulate → metabolic acidosis</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Triggers</strong></td>
+                            <td>Missed insulin doses, infection, illness, trauma</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Key Findings</strong></td>
+                            <td>
+                                • Hyperglycemia (>250 mg/dL)<br>
+                                • Ketonuria & ketonemia<br>
+                                • Metabolic acidosis (low pH, low HCO₃⁻)<br>
+                                • Kussmaul respirations (deep, rapid)<br>
+                                • Fruity breath odor<br>
+                                • Dehydration, tachycardia, confusion
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treatment</strong></td>
+                            <td>IV insulin, IV fluids (NS → D5½NS when glucose ~250), electrolyte replacement (esp. K⁺), monitor ABGs</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="complication-card hhs-card">
+                    <h4>💧 Hyperosmolar Hyperglycemic State (HHS)</h4>
+                    <table>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Description</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Population</strong></td>
+                            <td>Type 2 DM</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Onset</strong></td>
+                            <td>Slow (days–weeks)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cause</strong></td>
+                            <td>Insulin resistance → hyperglycemia → osmotic diuresis → dehydration without significant ketosis</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Key Findings</strong></td>
+                            <td>
+                                • Extreme hyperglycemia (>600 mg/dL)<br>
+                                • Severe dehydration (dry mucous membranes, poor turgor)<br>
+                                • No ketones (some insulin prevents fat breakdown)<br>
+                                • Neurological changes (lethargy, seizures, coma)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treatment</strong></td>
+                            <td>IV fluids (more aggressive than DKA), IV insulin, monitor electrolytes, treat underlying cause</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="section-card orange">
+                <h3><span class="emoji">⚖️</span> DKA vs HHS Quick Comparison</h3>
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>DKA</th>
+                        <th>HHS</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Onset</strong></td>
+                        <td>Rapid</td>
+                        <td>Slow</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ketones</strong></td>
+                        <td>Present</td>
+                        <td>Absent</td>
+                    </tr>
+                    <tr>
+                        <td><strong>pH</strong></td>
+                        <td>↓ (acidosis)</td>
+                        <td>Normal</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Glucose</strong></td>
+                        <td>>250 mg/dL</td>
+                        <td>>600 mg/dL</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Common in</strong></td>
+                        <td>Type 1 DM</td>
+                        <td>Type 2 DM</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Primary Issue</strong></td>
+                        <td>Insulin deficiency</td>
+                        <td>Insulin resistance + dehydration</td>
+                    </tr>
+                </table>
+
+                <div class="warning-box">
+                    <strong>⚠️ Remember:</strong> DKA = Type 1, Ketones, Acidosis, 250+ glucose<br>
+                    HHS = Type 2, No Ketones, 600+ glucose, SEVERE dehydration
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Chronic Complications -->
+        <div class="content-section">
+            <div class="section-card purple">
+                <h3><span class="emoji">⏳</span> Chronic Complications of Hyperglycemia</h3>
+                <p>Persistent hyperglycemia damages vessels and nerves, leading to microvascular and macrovascular complications.</p>
+            </div>
+
+            <div class="section-card blue">
+                <h3><span class="emoji">🔬</span> Microvascular Complications (Small Vessels)</h3>
+                <table>
+                    <tr>
+                        <th>System</th>
+                        <th>Pathophysiology</th>
+                        <th>Manifestations</th>
+                    </tr>
+                    <tr>
+                        <td><strong>👁️ Eyes (Retinopathy)</strong></td>
+                        <td>Damage to retinal capillaries → ischemia</td>
+                        <td>Vision loss, blindness</td>
+                    </tr>
+                    <tr>
+                        <td><strong>🫘 Kidneys (Nephropathy)</strong></td>
+                        <td>Thickening of glomerular basement membrane → ↓ filtration</td>
+                        <td>Proteinuria, renal failure</td>
+                    </tr>
+                    <tr>
+                        <td><strong>⚡ Nerves (Neuropathy)</strong></td>
+                        <td>Nerve ischemia → demyelination</td>
+                        <td>Peripheral numbness, burning pain, loss of sensation</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="section-card red">
+                <h3><span class="emoji">❤️</span> Macrovascular Complications (Large Vessels)</h3>
+                <table>
+                    <tr>
+                        <th>System</th>
+                        <th>Pathophysiology</th>
+                        <th>Manifestations</th>
+                    </tr>
+                    <tr>
+                        <td><strong>💓 Cardiovascular</strong></td>
+                        <td>Atherosclerosis → CAD, MI</td>
+                        <td>Chest pain, heart failure</td>
+                    </tr>
+                    <tr>
+                        <td><strong>🧠 Cerebrovascular</strong></td>
+                        <td>Vascular occlusion → stroke</td>
+                        <td>Hemiplegia, slurred speech</td>
+                    </tr>
+                    <tr>
+                        <td><strong>🦵 Peripheral Vascular</strong></td>
+                        <td>↓ blood flow → ulcers, gangrene</td>
+                        <td>Poor wound healing, amputation</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- Section 4: Glycemic Control -->
+        <div class="content-section">
+            <div class="section-card green">
+                <h3><span class="emoji">🎯</span> Importance of Glycemic Control</h3>
+                
+                <div class="highlight-box">
+                    <strong>🌟 Good blood glucose control slows or prevents both micro- and macrovascular damage.</strong>
+                </div>
+
+                <ul class="bullet-list" style="font-size: 1.1em;">
+                    <li><strong>Tight glycemic control (A1C < 7%)</strong> → ↓ risk of neuropathy, retinopathy, nephropathy, and CVD</li>
+                    <li><strong>Prevents cellular degeneration by:</strong>
+                        <ul style="margin-left: 30px; margin-top: 10px;">
+                            <li>↓ oxidative stress</li>
+                            <li>↓ glycation of proteins (AGEs)</li>
+                            <li>Preserving endothelial function</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <div class="warning-box">
+                    <strong>📊 A1C Target: < 7%</strong><br>
+                    This reflects average blood glucose over the past 2-3 months<br>
+                    Lower A1C = Lower complication risk
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5: Insulin Types -->
+        <div class="content-section">
+            <div class="section-card purple">
+                <h3><span class="emoji">💉</span> Insulin Types and Action Profiles</h3>
+                
+                <table>
+                    <tr>
+                        <th>Type</th>
+                        <th>Examples</th>
+                        <th>Onset</th>
+                        <th>Peak</th>
+                        <th>Duration</th>
+                        <th>Key Notes</th>
+                    </tr>
+                    <tr style="background: #ffebee;">
+                        <td><strong>Rapid-acting</strong></td>
+                        <td>Lispro (Humalog), Aspart (Novolog), Glulisine</td>
+                        <td>10–30 min</td>
+                        <td>30–90 min</td>
+                        <td>3–5 hr</td>
+                        <td>"Mealtime insulin" – give when tray is present</td>
+                    </tr>
+                    <tr style="background: #fff3e0;">
+                        <td><strong>Short-acting</strong></td>
+                        <td>Regular (Humulin R, Novolin R)</td>
+                        <td>30–60 min</td>
+                        <td>2–4 hr</td>
+                        <td>5–8 hr</td>
+                        <td>Only insulin that can be given IV</td>
+                    </tr>
+                    <tr style="background: #fff9c4;">
+                        <td><strong>Intermediate-acting</strong></td>
+                        <td>NPH (Humulin N, Novolin N)</td>
+                        <td>1–2 hr</td>
+                        <td>4–12 hr</td>
+                        <td>14–24 hr</td>
+                        <td>Cloudy; can mix with regular; roll vial gently</td>
+                    </tr>
+                    <tr style="background: #e8f5e9;">
+                        <td><strong>Long-acting</strong></td>
+                        <td>Glargine (Lantus), Detemir (Levemir), Degludec (Tresiba)</td>
+                        <td>1–4 hr</td>
+                        <td>None (steady)</td>
+                        <td>24+ hr</td>
+                        <td>Do not mix with other insulins; given once daily</td>
+                    </tr>
+                </table>
+
+                <div class="highlight-box">
+                    <strong>💡 Memory Tips:</strong><br>
+                    • <strong>Rapid</strong> = Ready to eat NOW (when food tray arrives)<br>
+                    • <strong>Regular</strong> = Only one for IV use<br>
+                    • <strong>NPH</strong> = Needs to be rolled (cloudy)<br>
+                    • <strong>Long-acting</strong> = Lone ranger (don't mix with others)
+                </div>
+            </div>
+
+            <div class="section-card blue">
+                <h3><span class="emoji">⏰</span> Insulin Timeline Visual</h3>
+                <div class="insulin-timeline">
+                    <h4 style="text-align: center; margin-bottom: 15px;">Onset → Peak → Duration</h4>
+                    <ul class="bullet-list">
+                        <li><strong style="color: #f44336;">Rapid-acting:</strong> 10-30 min → 30-90 min → 3-5 hr</li>
+                        <li><strong style="color: #ff9800;">Short-acting:</strong> 30-60 min → 2-4 hr → 5-8 hr</li>
+                        <li><strong style="color: #fdd835;">Intermediate-acting:</strong> 1-2 hr → 4-12 hr → 14-24 hr</li>
+                        <li><strong style="color: #4caf50;">Long-acting:</strong> 1-4 hr → No peak → 24+ hr</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 6: Oral Medications -->
+        <div class="content-section">
+            <div class="section-card green">
+                <h3><span class="emoji">💊</span> Oral Antidiabetic Drugs (Type 2 DM)</h3>
+                
+                <table>
+                    <tr>
+                        <th>Class</th>
+                        <th>Example(s)</th>
+                        <th>Mechanism of Action</th>
+                        <th>Side Effects / Nursing Considerations</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Biguanides</strong></td>
+                        <td>Metformin</td>
+                        <td>↓ hepatic glucose production, ↑ insulin sensitivity</td>
+                        <td>GI upset, lactic acidosis risk; hold 48 hrs after IV contrast</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sulfonylureas</strong></td>
+                        <td>Glipizide, Glyburide</td>
+                        <td>↑ insulin secretion from pancreas</td>
+                        <td>Hypoglycemia, weight gain</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Meglitinides</strong></td>
+                        <td>Repaglinide, Nateglinide</td>
+                        <td>Stimulate insulin release (short-acting)</td>
+                        <td>Take before meals; hypoglycemia risk</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Thiazolidinediones (TZDs)</strong></td>
+                        <td>Pioglitazone</td>
+                        <td>↑ insulin sensitivity in tissues</td>
+                        <td>Fluid retention, heart failure risk</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Alpha-glucosidase inhibitors</strong></td>
+                        <td>Acarbose, Miglitol</td>
+                        <td>Delay carbohydrate absorption</td>
+                        <td>Flatulence, diarrhea; take with first bite of food</td>
+                    </tr>
+                    <tr>
+                        <td><strong>DPP-4 inhibitors</strong></td>
+                        <td>Sitagliptin</td>
+                        <td>↑ incretin → ↑ insulin, ↓ glucagon</td>
+                        <td>Pancreatitis risk</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SGLT2 inhibitors</strong></td>
+                        <td>Canagliflozin, Dapagliflozin</td>
+                        <td>↑ urinary glucose excretion</td>
+                        <td>UTI, dehydration, genital infections</td>
+                    </tr>
+                </table>
+
+                <div class="warning-box">
+                    <strong>⚠️ Key Nursing Points:</strong><br>
+                    • <strong>Metformin:</strong> Hold before IV contrast (lactic acidosis risk)<br>
+                    • <strong>Sulfonylureas:</strong> Watch for hypoglycemia<br>
+                    • <strong>SGLT2 inhibitors:</strong> "Pee out the sugar" → UTI/dehydration risk
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 7: Med Comparison -->
+        <div class="content-section">
+            <div class="section-card orange">
+                <h3><span class="emoji">⚖️</span> Medication Comparison</h3>
+                
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Insulin</th>
+                        <th>Oral Antidiabetics</th>
+                        <th>Glucagon</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Primary Use</strong></td>
+                        <td>Type 1 & advanced Type 2 DM</td>
+                        <td>Type 2 DM</td>
+                        <td>Emergency hypoglycemia</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mechanism</strong></td>
+                        <td>Lowers blood glucose by allowing cellular uptake</td>
+                        <td>Increase insulin release, reduce glucose production, increase sensitivity</td>
+                        <td>Raises blood glucose by stimulating glycogenolysis and gluconeogenesis</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Route</strong></td>
+                        <td>SubQ, IV</td>
+                        <td>Oral</td>
+                        <td>IM, IV, SubQ</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Side Effects</strong></td>
+                        <td>Hypoglycemia, lipodystrophy</td>
+                        <td>Hypoglycemia (sulfonylureas), GI upset (metformin)</td>
+                        <td>Nausea, vomiting</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Special Notes</strong></td>
+                        <td>Rotate injection sites</td>
+                        <td>Monitor renal function</td>
+                        <td>Use if patient unconscious or NPO with hypoglycemia</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- Section 8: Hypo vs Hyper -->
+        <div class="content-section">
+            <div class="section-card yellow">
+                <h3><span class="emoji">⚠️</span> Hypoglycemia vs. Hyperglycemia</h3>
+                
+                <div class="hypo-hyper-grid">
+                    <div class="hypo-card">
+                        <h4>⬇️ HYPOGLYCEMIA (Low Blood Sugar)</h4>
+                        <p><strong>Blood Glucose:</strong> <70 mg/dL</p>
+                        <p><strong>Onset:</strong> Sudden</p>
+                        <p><strong>Causes:</strong></p>
+                        <ul class="bullet-list">
+                            <li>Too much insulin</li>
+                            <li>Skipping meals</li>
+                            <li>Exercise without carbs</li>
+                        </ul>
+                        <p><strong>Symptoms:</strong></p>
+                        <ul class="bullet-list">
+                            <li>Shakiness, sweating</li>
+                            <li>Hunger</li>
+                            <li>Confusion</li>
+                            <li>Tachycardia</li>
+                            <li>Headache, seizures</li>
+                        </ul>
+                        <p><strong>Treatment:</strong></p>
+                        <ul class="bullet-list">
+                            <li>15 g fast-acting carbs (juice, glucose gel)</li>
+                            <li>Recheck in 15 min</li>
+                            <li>Repeat if needed</li>
+                            <li><strong>Severe:</strong> Give glucagon IM/IV or D50 IV</li>
+                        </ul>
+                    </div>
+
+                    <div class="hyper-card">
+                        <h4>⬆️ HYPERGLYCEMIA (High Blood Sugar)</h4>
+                        <p><strong>Blood Glucose:</strong> >180 mg/dL</p>
+                        <p><strong>Onset:</strong> Gradual</p>
+                        <p><strong>Causes:</strong></p>
+                        <ul class="bullet-list">
+                            <li>Too little insulin</li>
+                            <li>Infection, stress</li>
+                            <li>Overeating</li>
+                        </ul>
+                        <p><strong>Symptoms (3 P's):</strong></p>
+                        <ul class="bullet-list">
+                            <li>Polyuria (excessive urination)</li>
+                            <li>Polydipsia (excessive thirst)</li>
+                            <li>Polyphagia (excessive hunger)</li>
+                            <li>Fatigue</li>
+                            <li>Blurred vision</li>
+                            <li>Dry skin</li>
+                        </ul>
+                        <p><strong>Treatment:</strong></p>
+                        <ul class="bullet-list">
+                            <li>Administer insulin</li>
+                            <li>Hydrate</li>
+                            <li>Monitor glucose and ketones</li>
+                            <li><strong>Severe:</strong> Hospitalization if DKA/HHS develops</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box" style="margin-top: 20px;">
+                    <strong>💡 Memory Tip:</strong><br>
+                    <strong>HYPO</strong> = "Hot and Sweaty" (sympathetic response - fast!)<br>
+                    <strong>HYPER</strong> = "3 P's" (Polyuria, Polydipsia, Polyphagia - gradual)
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 9: Nursing Priorities -->
+        <div class="content-section">
+            <div class="section-card purple">
+                <h3><span class="emoji">🩺</span> Nursing Priorities and Patient Education</h3>
+                
+                <ul class="bullet-list" style="font-size: 1.1em;">
+                    <li><strong>📊 Monitor</strong> blood glucose, A1C, and electrolytes regularly</li>
+                    <li><strong>📚 Teach</strong> s/s of hypo- vs. hyperglycemia and how to treat each</li>
+                    <li><strong>🥗 Encourage</strong> diet control, exercise, and medication adherence</li>
+                    <li><strong>👣 Emphasize</strong> foot care (daily inspection, podiatry visits)</li>
+                    <li><strong>🤒 Educate</strong> on sick day rules (check glucose frequently, stay hydrated)</li>
+                    <li><strong>👁️ Reinforce</strong> importance of yearly eye and kidney screenings</li>
+                    <li><strong>🍬 Keep</strong> a source of fast-acting glucose available at all times</li>
+                </ul>
+            </div>
+
+            <div class="section-card green">
+                <h3><span class="emoji">🎯</span> Key Patient Education Points</h3>
+                
+                <div class="highlight-box">
+                    <strong>Rule of 15 for Hypoglycemia:</strong><br>
+                    15 grams of carbs → Wait 15 minutes → Recheck → Repeat if needed
+                </div>
+
+                <div class="highlight-box">
+                    <strong>Sick Day Rules:</strong><br>
+                    • Check glucose more frequently (every 4 hours)<br>
+                    • Stay hydrated<br>
+                    • Take insulin even if not eating<br>
+                    • Check for ketones<br>
+                    • Call provider if glucose >250 or ketones present
+                </div>
+
+                <div class="highlight-box">
+                    <strong>Foot Care:</strong><br>
+                    • Inspect feet daily for cuts, blisters, redness<br>
+                    • Never go barefoot<br>
+                    • Wear proper fitting shoes<br>
+                    • See podiatrist regularly<br>
+                    • Report any changes immediately
+                </div>
+            </div>
+
+            <div class="section-card pink">
+                <h3 style="text-align: center;"><span class="emoji">💪</span> You've Got This!</h3>
+                <p style="text-align: center; font-size: 1.2em; margin-top: 15px;">
+                    Master these concepts and you'll ace your diabetes questions! 🌟
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSection(index) {
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            
+            sections[index].classList.add('active');
+            tabs[index].classList.add('active');
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

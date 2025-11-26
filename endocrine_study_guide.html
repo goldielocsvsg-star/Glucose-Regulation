@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 Endocrine System Study Guide 🌟</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .tabs {
+            display: flex;
+            background: #f8f9fa;
+            border-bottom: 3px solid #667eea;
+            overflow-x: auto;
+            flex-wrap: wrap;
+        }
+
+        .tab-button {
+            padding: 15px 25px;
+            background: #e9ecef;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s;
+            border-right: 1px solid #dee2e6;
+            flex-shrink: 0;
+        }
+
+        .tab-button:hover {
+            background: #dee2e6;
+        }
+
+        .tab-button.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .tab-content {
+            display: none;
+            padding: 30px;
+            animation: fadeIn 0.5s;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section {
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .pituitary-section { background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); }
+        .addison-section { background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%); }
+        .cushing-section { background: linear-gradient(135deg, #fccb90 0%, #d57eeb 100%); }
+        .thyroid-section { background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%); }
+        .parathyroid-section { background: linear-gradient(135deg, #f6d365 0%, #fda085 100%); }
+        .diabetes-section { background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%); }
+        .di-section { background: linear-gradient(135deg, #fdcbf1 0%, #e6dee9 100%); }
+        .siadh-section { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 2em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #34495e;
+            margin: 20px 0 15px 0;
+            font-size: 1.5em;
+        }
+
+        .mnemonic-box {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .mnemonic-box h4 {
+            color: #856404;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .key-points {
+            background: #d1ecf1;
+            border-left: 5px solid #17a2b8;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .key-points h4 {
+            color: #0c5460;
+            margin-bottom: 10px;
+        }
+
+        .key-points ul {
+            margin-left: 20px;
+        }
+
+        .key-points li {
+            margin: 8px 0;
+            color: #0c5460;
+        }
+
+        .warning-box {
+            background: #f8d7da;
+            border-left: 5px solid #dc3545;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .warning-box h4 {
+            color: #721c24;
+            margin-bottom: 10px;
+        }
+
+        .nursing-box {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+
+        .nursing-box h4 {
+            color: #155724;
+            margin-bottom: 10px;
+        }
+
+        .quiz-section {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .question {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .question h4 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .options {
+            margin: 15px 0;
+        }
+
+        .option {
+            padding: 12px;
+            margin: 8px 0;
+            background: #f8f9fa;
+            border: 2px solid #dee2e6;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .option:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+        }
+
+        .option.correct {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+
+        .option.incorrect {
+            background: #f8d7da;
+            border-color: #dc3545;
+        }
+
+        .rationale {
+            display: none;
+            margin-top: 15px;
+            padding: 15px;
+            background: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            border-radius: 5px;
+        }
+
+        .rationale.show {
+            display: block;
+            animation: slideDown 0.5s;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+            to {
+                opacity: 1;
+                max-height: 500px;
+            }
+        }
+
+        .show-answer-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 10px;
+            transition: transform 0.3s;
+        }
+
+        .show-answer-btn:hover {
+            transform: scale(1.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .comparison-table {
+            margin: 30px 0;
+        }
+
+        .highlight-yellow {
+            background: #fff3cd;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .highlight-pink {
+            background: #f8d7da;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .highlight-blue {
+            background: #cfe2ff;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .highlight-green {
+            background: #d1e7dd;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .emoji-large {
+            font-size: 2em;
+            margin-right: 10px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .lab-values {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #667eea;
+        }
+
+        strong {
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌟 Endocrine System Study Guide 🌟</h1>
+            <p>Master Pituitary, Adrenal, Thyroid, Parathyroid & More!</p>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" onclick="openTab(event, 'overview')">📋 Overview</button>
+            <button class="tab-button" onclick="openTab(event, 'pituitary')">🧠 Pituitary</button>
+            <button class="tab-button" onclick="openTab(event, 'adrenal')">💪 Adrenal</button>
+            <button class="tab-button" onclick="openTab(event, 'thyroid')">🦋 Thyroid</button>
+            <button class="tab-button" onclick="openTab(event, 'parathyroid')">🔬 Parathyroid</button>
+            <button class="tab-button" onclick="openTab(event, 'diabetes')">🩸 Diabetes</button>
+            <button class="tab-button" onclick="openTab(event, 'quiz')">✅ NCLEX Quiz</button>
+        </div>
+
+        <!-- OVERVIEW TAB -->
+        <div id="overview" class="tab-content active">
+            <div class="section pituitary-section">
+                <h2><span class="emoji-large">🎯</span>Endocrine System Overview</h2>
+                
+                <div class="key-points">
+                    <h4>🌟 Key Endocrine Glands & Hormones</h4>
+                    <ul>
+                        <li><strong>Hypothalamus & Pituitary:</strong> "Master control center" regulating other glands</li>
+                        <li><strong>Thyroid:</strong> T3, T4 (metabolism), Calcitonin (↓ calcium)</li>
+                        <li><strong>Parathyroid:</strong> PTH (↑ calcium)</li>
+                        <li><strong>Adrenal Cortex:</strong> Cortisol (stress), Aldosterone (Na+/K+ balance)</li>
+                        <li><strong>Adrenal Medulla:</strong> Epinephrine & Norepinephrine (fight-or-flight)</li>
+                        <li><strong>Pancreas:</strong> Insulin (↓ glucose), Glucagon (↑ glucose)</li>
+                        <li><strong>Gonads:</strong> Estrogen, Progesterone, Testosterone</li>
+                    </ul>
+                </div>
+
+                <h3>🔄 Negative Feedback Mechanism</h3>
+                <p>The endocrine system uses <span class="highlight-blue">negative feedback loops</span> to maintain homeostasis:</p>
+                <ul>
+                    <li>When hormone levels ↑ → signals body to ↓ production</li>
+                    <li>When hormone levels ↓ → signals body to ↑ production</li>
+                    <li>Example: High T3/T4 → ↓ TSH → ↓ thyroid hormone production</li>
+                </ul>
+
+                <div class="mnemonic-box">
+                    <h4>🧠 Remember the Axis!</h4>
+                    <p><strong>Hypothalamus → Pituitary → Target Gland</strong></p>
+                    <p>Think: <strong>"The BOSS (hypothalamus) tells the MANAGER (pituitary) who tells the WORKERS (target glands)!"</strong></p>
+                </div>
+
+                <h3>📊 Diagnostic Studies</h3>
+                <div class="grid-2">
+                    <div class="lab-values">
+                        <h4>Laboratory Tests</h4>
+                        <ul>
+                            <li>Hormone levels (TSH, T3, T4, PTH, cortisol)</li>
+                            <li>Glucose, electrolytes (Na+, K+, Ca++)</li>
+                            <li>Stimulation & suppression tests</li>
+                            <li>Urine specific gravity</li>
+                        </ul>
+                    </div>
+                    <div class="lab-values">
+                        <h4>Imaging Studies</h4>
+                        <ul>
+                            <li>MRI/CT scans (tumors)</li>
+                            <li>Thyroid scan (hot vs. cold spots)</li>
+                            <li>X-rays (bone density)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PITUITARY TAB -->
+        <div id="pituitary" class="tab-content">
+            <div class="section pituitary-section">
+                <h2><span class="emoji-large">🧠</span>Pituitary Disorders</h2>
+
+                <h3>🔻 HYPOPITUITARISM (Too Little)</h3>
+                <div class="key-points">
+                    <h4>Pathophysiology</h4>
+                    <ul>
+                        <li>↓ ACTH → ↓ cortisol/aldosterone → fatigue, hypotension, hyponatremia, hyperkalemia</li>
+                        <li>↓ TSH → ↓ T3/T4 → weight gain, fatigue, cold intolerance</li>
+                        <li>↓ FSH/LH → reproductive dysfunction, amenorrhea</li>
+                        <li>↓ GH → ↓ bone density, muscle weakness</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>🩺 Nursing Care</h4>
+                    <ul>
+                        <li>Monitor VS for hypotension & tachycardia</li>
+                        <li>Check glucose for hypoglycemia</li>
+                        <li>Fall precautions (↓ bone density)</li>
+                        <li>Hormone replacement therapy</li>
+                        <li><strong>Education:</strong> Take meds in AM to mimic natural cycles</li>
+                    </ul>
+                </div>
+
+                <h3>🔺 HYPERPITUITARISM (Too Much)</h3>
+                <div class="key-points">
+                    <h4>Clinical Manifestations</h4>
+                    <ul>
+                        <li><span class="highlight-yellow">↑ GH in adults:</span> Acromegaly (enlarged hands/feet, coarse facial features)</li>
+                        <li><span class="highlight-yellow">↑ GH in children:</span> Gigantism</li>
+                        <li><span class="highlight-yellow">↑ ACTH:</span> Cushing's Disease</li>
+                        <li><span class="highlight-yellow">↑ Prolactin:</span> Galactorrhea, hypogonadism</li>
+                        <li>Visual disturbances (tumor pressing on optic nerve)</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Post-Transsphenoidal Surgery Care</h4>
+                    <ul>
+                        <li><strong>HOB 45-60°</strong> to reduce ICP</li>
+                        <li>Watch for <span class="highlight-pink">CSF leak</span> (halo sign, clear nasal drainage)</li>
+                        <li>Monitor for DI (polyuria)</li>
+                        <li><strong>NO:</strong> coughing, sneezing, nose blowing, bending at waist</li>
+                        <li><strong>NO:</strong> tooth brushing for 2 weeks (use floss + warm water rinses)</li>
+                        <li>Humidified O2 via face tent (NOT nasal cannula)</li>
+                    </ul>
+                </div>
+
+                <h3>💧 DIABETES INSIPIDUS (DI)</h3>
+                <div class="di-section section">
+                    <div class="mnemonic-box">
+                        <h4>🎯 DI = "Dry Inside"</h4>
+                        <p><strong>D</strong>ehydration<br>
+                        <strong>I</strong>nsipid (dilute) urine</p>
+                    </div>
+
+                    <div class="key-points">
+                        <h4>Pathophysiology</h4>
+                        <p><span class="highlight-blue">↓ ADH</span> → kidneys can't reabsorb water → massive water loss</p>
+                        <ul>
+                            <li><strong>Symptoms:</strong> Polyuria (>4L/day), polydipsia, nocturia, dehydration</li>
+                            <li><strong>Labs:</strong> ↑ Na+, ↑ serum osmolality, ↓ urine specific gravity (<1.005)</li>
+                        </ul>
+                    </div>
+
+                    <div class="nursing-box">
+                        <h4>💊 Treatment</h4>
+                        <ul>
+                            <li><strong>Desmopressin (DDAVP)</strong> - synthetic ADH</li>
+                            <li>IV hypotonic fluids</li>
+                            <li>Monitor I&O, daily weights, VS</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>💦 SIADH (Syndrome of Inappropriate ADH)</h3>
+                <div class="siadh-section section">
+                    <div class="mnemonic-box">
+                        <h4>🎯 SIADH = "Soaked Inside"</h4>
+                        <p><strong>S</strong>odium low (hyponatremia)<br>
+                        <strong>I</strong>nappropriate ADH<br>
+                        <strong>A</strong>ntidiuretic hormone excess<br>
+                        <strong>D</strong>ilutional hyponatremia<br>
+                        <strong>H</strong>ighly concentrated urine</p>
+                    </div>
+
+                    <div class="key-points">
+                        <h4>Pathophysiology</h4>
+                        <p><span class="highlight-pink">↑ ADH</span> → kidneys reabsorb TOO MUCH water → diluted blood</p>
+                        <ul>
+                            <li><strong>Symptoms:</strong> ↓ urine output, confusion, headache, seizures (if Na+ <120)</li>
+                            <li><strong>Labs:</strong> ↓ Na+ (<135), ↓ serum osmolality, ↑ urine specific gravity (>1.030)</li>
+                        </ul>
+                    </div>
+
+                    <div class="warning-box">
+                        <h4>⚠️ Treatment</h4>
+                        <ul>
+                            <li><strong>Fluid restriction</strong> (<1000 mL/day)</li>
+                            <li>3% hypertonic saline (via central line for severe cases)</li>
+                            <li>Demeclocycline, loop diuretics</li>
+                            <li>Seizure precautions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="comparison-table">
+                    <h3>⚖️ DI vs. SIADH Comparison</h3>
+                    <table>
+                        <tr>
+                            <th>Feature</th>
+                            <th>DI (Diabetes Insipidus)</th>
+                            <th>SIADH</th>
+                        </tr>
+                        <tr>
+                            <td><strong>ADH Level</strong></td>
+                            <td>↓ Decreased</td>
+                            <td>↑ Increased</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Urine Output</strong></td>
+                            <td>↑ Polyuria (>4L/day)</td>
+                            <td>↓ Oliguria</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Urine Specific Gravity</strong></td>
+                            <td>↓ <1.005 (dilute)</td>
+                            <td>↑ >1.030 (concentrated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Serum Sodium</strong></td>
+                            <td>↑ Hypernatremia</td>
+                            <td>↓ Hyponatremia</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Serum Osmolality</strong></td>
+                            <td>↑ High</td>
+                            <td>↓ Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fluid Status</strong></td>
+                            <td>Dehydrated</td>
+                            <td>Fluid overload</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treatment</strong></td>
+                            <td>Desmopressin (give ADH)</td>
+                            <td>Fluid restriction</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Think</strong></td>
+                            <td>"Dry Inside"</td>
+                            <td>"Soaked Inside"</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADRENAL TAB -->
+        <div id="adrenal" class="tab-content">
+            <div class="section addison-section">
+                <h2><span class="emoji-large">💪</span>Adrenal Disorders</h2>
+
+                <h3>⬇️ ADDISON'S DISEASE (Adrenal Insufficiency)</h3>
+                <div class="mnemonic-box">
+                    <h4>🎯 ADDISON Mnemonic</h4>
+                    <p><strong>A</strong> - Autoimmune cause (most common)<br>
+                    <strong>D</strong> - Darkened skin (hyperpigmentation)<br>
+                    <strong>D</strong> - Dehydration, diarrhea, dizziness<br>
+                    <strong>I</strong> - Increased K+, Ca++<br>
+                    <strong>S</strong> - Salt cravings, sodium ↓<br>
+                    <strong>O</strong> - Onset slow (chronic) or sudden (crisis)<br>
+                    <strong>N</strong> - Need for lifelong hormone replacement</p>
+                </div>
+
+                <div class="key-points">
+                    <h4>Pathophysiology</h4>
+                    <ul>
+                        <li>↓ Cortisol → hypoglycemia, poor stress response</li>
+                        <li>↓ Aldosterone → Na+ loss, K+ retention → hypotension, dehydration</li>
+                        <li><span class="highlight-yellow">Bronze skin color</span> (↑ ACTH stimulates melanin)</li>
+                    </ul>
+                </div>
+
+                <div class="lab-values">
+                    <h4>📊 Lab Values</h4>
+                    <ul>
+                        <li>↓ Na+, ↓ Cortisol, ↓ Glucose</li>
+                        <li>↑ K+, ↑ BUN, ↑ Ca++</li>
+                        <li>ACTH stimulation test: No cortisol increase</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>🚨 ADDISONIAN CRISIS (Acute Adrenal Insufficiency)</h4>
+                    <p><strong>Triggers:</strong> Sudden steroid withdrawal, stress, trauma, infection</p>
+                    <p><strong>Symptoms:</strong> Severe hypotension, shock, hypoglycemia, hyperkalemia</p>
+                    <p><strong>EMERGENCY Treatment:</strong></p>
+                    <ul>
+                        <li>IV hydrocortisone STAT</li>
+                        <li>0.9% NS or D5NS rapid infusion</li>
+                        <li>Treat hyperkalemia: Insulin + glucose, calcium, Kayexalate</li>
+                        <li>Monitor ECG continuously</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>💊 Medications</h4>
+                    <ul>
+                        <li><strong>Hydrocortisone/Prednisone</strong> (glucocorticoid)</li>
+                        <li><strong>Fludrocortisone</strong> (mineralocorticoid)</li>
+                        <li><strong>Education:</strong> NEVER stop steroids abruptly!</li>
+                        <li>Increase dose during stress/illness</li>
+                        <li>Keep emergency hydrocortisone kit</li>
+                        <li>Report signs of infection immediately</li>
+                    </ul>
+                </div>
+
+                <h3>⬆️ CUSHING'S DISEASE/SYNDROME</h3>
+                <div class="cushing-section section">
+                    <div class="mnemonic-box">
+                        <h4>🎯 CUSHING'S Mnemonic</h4>
+                        <p><strong>C</strong> - Central obesity, moon face, buffalo hump<br>
+                        <strong>U</strong> - Unusual hair growth (hirsutism), acne<br>
+                        <strong>S</strong> - Skin changes: thin, bruising, purple striae<br>
+                        <strong>H</strong> - Hypertension, hyperglycemia<br>
+                        <strong>I</strong> - Infections (frequent, poor healing)<br>
+                        <strong>N</strong> - Neuro changes: depression, irritability<br>
+                        <strong>G</strong> - Glucose intolerance<br>
+                        <strong>S</strong> - Suppressed immunity, scant menses</p>
+                    </div>
+
+                    <div class="key-points">
+                        <h4>Pathophysiology</h4>
+                        <ul>
+                            <li><span class="highlight-yellow">↑ Cortisol</span> from pituitary tumor (Disease) or exogenous steroids (Syndrome)</li>
+                            <li>Affects: metabolism, immune function, fluid balance</li>
+                        </ul>
+                    </div>
+
+                    <div class="lab-values">
+                        <h4>📊 Labs & Diagnostics</h4>
+                        <ul>
+                            <li>↑ Cortisol (blood, urine, saliva)</li>
+                            <li>↑ ACTH (if pituitary), ↓ ACTH (if adrenal/medication)</li>
+                            <li>↑ Na+, ↑ Glucose, ↓ K+, ↓ Ca++</li>
+                            <li><strong>Dexamethasone suppression test:</strong> No cortisol suppression = Cushing's</li>
+                        </ul>
+                    </div>
+
+                    <div class="nursing-box">
+                        <h4>🩺 Nursing Care</h4>
+                        <ul>
+                            <li>Monitor VS, glucose, weight daily</li>
+                            <li><strong>Infection prevention</strong> (immunosuppressed)</li>
+                            <li><strong>Fall precautions</strong> (osteoporosis, muscle weakness)</li>
+                            <li>Skin care (thin, fragile skin)</li>
+                            <li>Emotional support (body image disturbance)</li>
+                            <li>Diet: High Ca++, vitamin D, protein; Low Na+</li>
+                        </ul>
+                    </div>
+
+                    <div class="warning-box">
+                        <h4>⚠️ Post-Adrenalectomy Care</h4>
+                        <ul>
+                            <li>Monitor for <span class="highlight-pink">adrenal crisis</span></li>
+                            <li>Lifelong glucocorticoid replacement</li>
+                            <li>Stress dose adjustments needed</li>
+                            <li>Watch for hypotension, hypoglycemia</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>🎯 PHEOCHROMOCYTOMA</h3>
+                <div class="key-points">
+                    <h4>What is it?</h4>
+                    <p>Rare tumor of adrenal medulla secreting <span class="highlight-yellow">excess catecholamines</span> (epinephrine, norepinephrine)</p>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Symptoms (Paroxysmal Episodes)</h4>
+                    <ul>
+                        <li>Severe hypertension (can be fatal)</li>
+                        <li>Pounding headache</li>
+                        <li>Tachycardia, palpitations</li>
+                        <li>Excessive sweating</li>
+                        <li>Anxiety, tremors</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>🩺 Nursing Care</h4>
+                    <ul>
+                        <li><strong>NEVER palpate abdomen</strong> (can trigger hypertensive crisis!)</li>
+                        <li>Alpha-blockers first, then beta-blockers</li>
+                        <li>Maintain calm environment</li>
+                        <li>HOB elevated</li>
+                        <li>Definitive treatment: Adrenalectomy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- THYROID TAB -->
+        <div id="thyroid" class="tab-content">
+            <div class="section thyroid-section">
+                <h2><span class="emoji-large">🦋</span>Thyroid Disorders</h2>
+
+                <h3>🐌 HYPOTHYROIDISM (Slow Metabolism)</h3>
+                <div class="key-points">
+                    <h4>Pathophysiology</h4>
+                    <ul>
+                        <li>Most common cause: <strong>Hashimoto's thyroiditis</strong> (autoimmune)</li>
+                        <li>↓ T3 & T4 → everything slows down!</li>
+                        <li>More common in women ages 30-60</li>
+                    </ul>
+                </div>
+
+                <div class="mnemonic-box">
+                    <h4>🎯 Think "SLOW DOWN"</h4>
+                    <p>Everything is <span class="highlight-blue">decreased</span> or <span class="highlight-blue">slow</span>:</p>
+                    <ul>
+                        <li>↓ Metabolism → weight GAIN (despite poor appetite)</li>
+                        <li>↓ HR → bradycardia</li>
+                        <li>↓ Body temp → cold intolerance</li>
+                        <li>↓ GI motility → constipation</li>
+                        <li>↓ Mental function → depression, memory issues</li>
+                        <li>Dry skin, hair loss, fatigue</li>
+                        <li><span class="highlight-yellow">Myxedema:</span> Non-pitting edema</li>
+                    </ul>
+                </div>
+
+                <div class="lab-values">
+                    <h4>📊 Lab Values</h4>
+                    <ul>
+                        <li><strong>Primary:</strong> ↓ T3/T4, ↑ TSH</li>
+                        <li><strong>Secondary:</strong> ↓ T3/T4, ↓ or normal TSH</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>🚨 MYXEDEMA COMA (Life-Threatening!)</h4>
+                    <p><strong>Triggers:</strong> Untreated hypothyroidism + stressor (infection, surgery, stopping meds)</p>
+                    <p><strong>Symptoms:</strong></p>
+                    <ul>
+                        <li>Severe hypothermia, bradycardia, hypotension</li>
+                        <li>Hypoventilation, hypoxia</li>
+                        <li>Hypoglycemia, hyponatremia</li>
+                        <li>Decreased LOC → coma</li>
+                    </ul>
+                    <p><strong>Treatment:</strong></p>
+                    <ul>
+                        <li>IV levothyroxine</li>
+                        <li>Warm blankets (NOT heating pads!)</li>
+                        <li>Ventilatory support</li>
+                        <li>Treat underlying cause</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>💊 Treatment: Levothyroxine (Synthroid)</h4>
+                    <ul>
+                        <li>Take on <strong>empty stomach</strong> 30-60 min before breakfast</li>
+                        <li><strong>Lifelong therapy</strong></li>
+                        <li>Start LOW, go SLOW (especially in elderly/CAD patients)</li>
+                        <li>Avoid fiber, calcium, iron, antacids within 4 hours</li>
+                        <li>Monitor for signs of hyperthyroidism (too much med)</li>
+                    </ul>
+                </div>
+
+                <h3>🚀 HYPERTHYROIDISM (Fast Metabolism)</h3>
+                <div class="key-points">
+                    <h4>Pathophysiology</h4>
+                    <ul>
+                        <li>Most common cause: <strong>Graves' Disease</strong> (autoimmune)</li>
+                        <li>↑ T3 & T4 → everything speeds up!</li>
+                        <li>More common in women ages 20-40</li>
+                    </ul>
+                </div>
+
+                <div class="mnemonic-box">
+                    <h4>🎯 Think "SPEED UP"</h4>
+                    <p>Everything is <span class="highlight-pink">increased</span> or <span class="highlight-pink">fast</span>:</p>
+                    <ul>
+                        <li>↑ Metabolism → weight LOSS (despite ↑ appetite)</li>
+                        <li>↑ HR → tachycardia, palpitations, A-fib</li>
+                        <li>↑ Body temp → heat intolerance, sweating</li>
+                        <li>↑ GI motility → diarrhea</li>
+                        <li>↑ Mental activity → nervousness, insomnia, tremors</li>
+                        <li><span class="highlight-yellow">Exophthalmos:</span> Bulging eyes (Graves')</li>
+                        <li>Goiter (enlarged thyroid)</li>
+                    </ul>
+                </div>
+
+                <div class="lab-values">
+                    <h4>📊 Lab Values</h4>
+                    <ul>
+                        <li><strong>Primary:</strong> ↑ T3/T4, ↓ TSH</li>
+                        <li>Thyroid antibodies present (Graves')</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>🚨 THYROID STORM (Life-Threatening!)</h4>
+                    <p><strong>Triggers:</strong> Untreated hyperthyroidism + stressor (infection, surgery, trauma)</p>
+                    <p><strong>Symptoms:</strong></p>
+                    <ul>
+                        <li>Extreme tachycardia (>140 bpm)</li>
+                        <li>High fever (>104°F)</li>
+                        <li>Severe HTN</li>
+                        <li>Agitation, confusion, delirium</li>
+                        <li>N/V, diarrhea, abdominal pain</li>
+                    </ul>
+                    <p><strong>Treatment:</strong></p>
+                    <ul>
+                        <li>Beta-blockers (propranolol)</li>
+                        <li>Antithyroid drugs (PTU, methimazole)</li>
+                        <li>Iodine (AFTER antithyroid meds!)</li>
+                        <li>Cooling measures, acetaminophen (NOT aspirin)</li>
+                        <li>Treat underlying cause</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>💊 Treatments</h4>
+                    <ul>
+                        <li><strong>Beta-blockers:</strong> Control symptoms (HR, BP, tremors)</li>
+                        <li><strong>Antithyroid drugs:</strong> Methimazole, PTU</li>
+                        <li><strong>Radioactive iodine (I-131):</strong> Destroys thyroid tissue</li>
+                        <li><strong>Thyroidectomy:</strong> Surgical removal</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Post-Thyroidectomy Care</h4>
+                    <ul>
+                        <li>Semi-Fowler's position</li>
+                        <li>Support neck (NO flexion/hyperextension)</li>
+                        <li>Watch for <span class="highlight-pink">hemorrhage</span> (check behind neck)</li>
+                        <li>Watch for <span class="highlight-pink">laryngeal nerve damage</span> (hoarseness)</li>
+                        <li>Watch for <span class="highlight-pink">hypocalcemia</span> (Chvostek's/Trousseau's signs)</li>
+                        <li>Keep trach tray, Ca++ gluconate at bedside</li>
+                    </ul>
+                </div>
+
+                <h3>🔬 Thyroid Cancer</h3>
+                <div class="key-points">
+                    <h4>Key Points</h4>
+                    <ul>
+                        <li>Most common endocrine malignancy</li>
+                        <li>3x more common in women</li>
+                        <li><strong>Presentation:</strong> Painless thyroid nodule</li>
+                        <li><strong>Risk factors:</strong> Childhood radiation, family history</li>
+                        <li><strong>Types:</strong> Papillary (most common), follicular, medullary, anaplastic</li>
+                        <li><strong>Treatment:</strong> Thyroidectomy + radioiodine therapy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARATHYROID TAB -->
+        <div id="parathyroid" class="tab-content">
+            <div class="section parathyroid-section">
+                <h2><span class="emoji-large">🔬</span>Parathyroid Disorders</h2>
+
+                <div class="key-points">
+                    <h4>🎯 Remember PTH Function</h4>
+                    <p><strong>PTH = "Pulls The Calcium" (from bones to blood)</strong></p>
+                    <p>PTH <span class="highlight-yellow">INCREASES</span> serum calcium by:</p>
+                    <ul>
+                        <li>↑ Bone resorption (releases Ca++ from bones)</li>
+                        <li>↑ Kidney reabsorption of Ca++</li>
+                        <li>↑ Intestinal absorption (via vitamin D activation)</li>
+                    </ul>
+                    <p>PTH <span class="highlight-blue">DECREASES</span> serum phosphorus</p>
+                </div>
+
+                <h3>⬇️ HYPOPARATHYROIDISM (Low Ca++)</h3>
+                <div class="key-points">
+                    <h4>Causes</h4>
+                    <ul>
+                        <li>Most common: Accidental removal during thyroid/neck surgery</li>
+                        <li>Autoimmune destruction</li>
+                        <li>Congenital (DiGeorge syndrome)</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Symptoms of Hypocalcemia</h4>
+                    <p><strong>Think: "Irritable Nerves & Muscles"</strong></p>
+                    <ul>
+                        <li>Numbness, tingling (perioral, fingers, toes)</li>
+                        <li>Muscle cramps, spasms, tetany</li>
+                        <li><span class="highlight-pink">Chvostek's sign:</span> Facial twitching when tapping facial nerve</li>
+                        <li><span class="highlight-pink">Trousseau's sign:</span> Hand spasm with BP cuff inflation</li>
+                        <li><strong>LIFE-THREATENING:</strong> Laryngospasm (airway obstruction!)</li>
+                        <li>Prolonged QT interval, dysrhythmias</li>
+                        <li>Seizures</li>
+                    </ul>
+                </div>
+
+                <div class="lab-values">
+                    <h4>📊 Lab Values</h4>
+                    <ul>
+                        <li>↓ Ca++, ↓ PTH</li>
+                        <li>↑ Phosphorus</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>💊 Treatment</h4>
+                    <ul>
+                        <li><strong>Acute:</strong> IV calcium gluconate (SLOWLY - can cause dysrhythmias)</li>
+                        <li><strong>Chronic:</strong> Oral Ca++ & vitamin D supplements</li>
+                        <li>Diet: High Ca++, low phosphorus</li>
+                        <li>Keep emergency airway equipment ready</li>
+                        <li>Seizure precautions</li>
+                    </ul>
+                </div>
+
+                <h3>⬆️ HYPERPARATHYROIDISM (High Ca++)</h3>
+                <div class="key-points">
+                    <h4>Causes</h4>
+                    <ul>
+                        <li><strong>Primary:</strong> Parathyroid adenoma</li>
+                        <li><strong>Secondary:</strong> Chronic kidney disease, Vitamin D deficiency</li>
+                    </ul>
+                </div>
+
+                <div class="mnemonic-box">
+                    <h4>🎯 Hypercalcemia Symptoms: "STONES, BONES, GROANS, MOANS"</h4>
+                    <ul>
+                        <li><strong>STONES:</strong> Kidney stones (hypercalciuria)</li>
+                        <li><strong>BONES:</strong> Bone pain, fractures (Ca++ pulled from bones)</li>
+                        <li><strong>GROANS:</strong> Abdominal pain, constipation, N/V (GI issues)</li>
+                        <li><strong>MOANS:</strong> Fatigue, depression, confusion (neuropsych)</li>
+                        <li>Also: Polyuria, muscle weakness</li>
+                        <li>Shortened QT interval</li>
+                    </ul>
+                </div>
+
+                <div class="lab-values">
+                    <h4>📊 Lab Values</h4>
+                    <ul>
+                        <li>↑ Ca++, ↑ PTH</li>
+                        <li>↓ Phosphorus</li>
+                    </ul>
+                </div>
+
+                <div class="nursing-box">
+                    <h4>💊 Treatment</h4>
+                    <ul>
+                        <li>Increase oral fluids (prevent kidney stones)</li>
+                        <li>IV normal saline (promotes Ca++ excretion)</li>
+                        <li>Loop diuretics (NOT thiazides - they ↑ Ca++)</li>
+                        <li>Avoid: Ca++ antacids, vitamin D, thiazide diuretics</li>
+                        <li><strong>Definitive:</strong> Parathyroidectomy</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Post-Parathyroidectomy Care</h4>
+                    <ul>
+                        <li>Risk of <span class="highlight-pink">HYPOCALCEMIA</span> (parathyroid tissue removed)</li>
+                        <li>Watch for Chvostek's/Trousseau's signs</li>
+                        <li>Monitor for laryngospasm (airway emergency!)</li>
+                        <li>Keep Ca++ gluconate & trach tray at bedside</li>
+                    </ul>
+                </div>
+
+                <div class="comparison-table">
+                    <h3>⚖️ Calcium Disorders Comparison</h3>
+                    <table>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Hypocalcemia (↓ Ca++)</th>
+                            <th>Hypercalcemia (↑ Ca++)</th>
+                        </tr>
+                        <tr>
+                            <td><strong>PTH Level</strong></td>
+                            <td>↓ Decreased</td>
+                            <td>↑ Increased</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Phosphorus</strong></td>
+                            <td>↑ High</td>
+                            <td>↓ Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Neuromuscular</strong></td>
+                            <td>Hyperexcitable (tetany, spasms)</td>
+                            <td>Hypoexcitable (weakness, fatigue)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Signs</strong></td>
+                            <td>Chvostek's, Trousseau's positive</td>
+                            <td>Stones, bones, groans, moans</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ECG</strong></td>
+                            <td>Prolonged QT</td>
+                            <td>Shortened QT</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Emergency Risk</strong></td>
+                            <td>Laryngospasm, seizures</td>
+                            <td>Dysrhythmias, kidney stones</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Treatment</strong></td>
+                            <td>IV/PO Ca++, vitamin D</td>
+                            <td>IV fluids, loop diuretics</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- DIABETES TAB -->
+        <div id="diabetes" class="tab-content">
+            <div class="section diabetes-section">
+                <h2><span class="emoji-large">🩸</span>Diabetes Mellitus</h2>
+
+                <div class="key-points">
+                    <h4>🎯 Insulin's Role</h4>
+                    <p>Insulin is the "KEY" that unlocks cells to let glucose in!</p>
+                    <ul>
+                        <li>Without insulin → glucose stays in blood → hyperglycemia</li>
+                        <li><strong>Type 1:</strong> NO insulin (pancreatic beta cells destroyed)</li>
+                        <li><strong>Type 2:</strong> Insulin resistance + inadequate insulin</li>
+                    </ul>
+                </div>
+
+                <h3>📊 Diagnostic Criteria</h3>
+                <div class="lab-values">
+                    <ul>
+                        <li><strong>Fasting glucose ≥126 mg/dL</strong></li>
+                        <li><strong>Random glucose ≥200 mg/dL</strong> (with symptoms)</li>
+                        <li><strong>HbA1c ≥6.5%</strong></li>
+                        <li><strong>OGTT ≥200 mg/dL</strong> at 2 hours</li>
+                    </ul>
+                </div>
+
+                <h3>🔻 HYPOGLYCEMIA (<70 mg/dL)</h3>
+                <div class="warning-box">
+                    <h4>⚠️ Symptoms: "Cold & Clammy = Need Some Candy"</h4>
+                    <ul>
+                        <li>Shakiness, tremors</li>
+                        <li>Sweating (diaphoresis)</li>
+                        <li>Anxiety, nervousness</li>
+                        <li>Hunger</li>
+                        <li>Tachycardia, palpitations</li>
+                        <li>Confusion, difficulty concentrating</li>
+                        <li>Blurred vision</li>
+                        <li><strong>Severe:</strong> Seizures, loss of consciousness</li>
+                    </ul>
+                    <h4>💊 Treatment: Rule of 15</h4>
+                    <ul>
+                        <li>Give <strong>15g fast-acting carbs</strong> (juice, glucose tabs, candy)</li>
+                        <li>Wait <strong>15 minutes</strong></li>
+                        <li>Recheck glucose</li>
+                        <li>Repeat if still <70 mg/dL</li>
+                        <li><strong>If unconscious:</strong> Glucagon IM/SubQ or D50 IV</li>
+                    </ul>
+                </div>
+
+                <h3>🔺 HYPERGLYCEMIA (>180 mg/dL)</h3>
+                <div class="warning-box">
+                    <h4>⚠️ Symptoms: "Hot & Dry = Sugar High"</h4>
+                    <ul>
+                        <li>The 3 P's: <strong>Polyuria, Polydipsia, Polyphagia</strong></li>
+                        <li>Blurred vision</li>
+                        <li>Fatigue, weakness</li>
+                        <li>Dry skin, poor wound healing</li>
+                        <li>Fruity breath (ketones)</li>
+                        <li>N/V, abdominal pain</li>
+                        <li>Kussmaul breathing (deep, rapid)</li>
+                    </ul>
+                </div>
+
+                <h3>🚨 DIABETIC KETOACIDOSIS (DKA)</h3>
+                <div class="warning-box">
+                    <h4>Life-Threatening Emergency!</h4>
+                    <p><strong>Common in Type 1 DM</strong></p>
+                    <p><strong>Pathophysiology:</strong> No insulin → body burns fat for energy → ketones → acidosis</p>
+                    <h4>Symptoms</h4>
+                    <ul>
+                        <li>Glucose >250 mg/dL</li>
+                        <li>pH <7.3 (acidosis)</li>
+                        <li>Positive ketones (blood, urine)</li>
+                        <li>Fruity breath</li>
+                        <li>Kussmaul breathing</li>
+                        <li>Dehydration, hypotension</li>
+                        <li>Altered LOC</li>
+                    </ul>
+                    <h4>Treatment</h4>
+                    <ul>
+                        <li>IV fluids (NS) - rapid rehydration</li>
+                        <li>IV regular insulin infusion</li>
+                        <li>K+ replacement (insulin drives K+ into cells)</li>
+                        <li>Monitor glucose, K+, ABGs</li>
+                        <li>ICU admission</li>
+                    </ul>
+                </div>
+
+                <h3>💊 Insulin Types</h3>
+                <table>
+                    <tr>
+                        <th>Type</th>
+                        <th>Onset</th>
+                        <th>Peak</th>
+                        <th>Duration</th>
+                        <th>Notes</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Rapid-Acting</strong><br>(Lispro, Aspart)</td>
+                        <td>15-30 min</td>
+                        <td>0.5-3 hr</td>
+                        <td>3-5 hr</td>
+                        <td>Give with meals</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Short-Acting</strong><br>(Regular)</td>
+                        <td>30-60 min</td>
+                        <td>2-4 hr</td>
+                        <td>4-12 hr</td>
+                        <td>Give 30 min before meals</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Intermediate</strong><br>(NPH)</td>
+                        <td>1-2 hr</td>
+                        <td>4-12 hr</td>
+                        <td>14-24 hr</td>
+                        <td>Cloudy appearance</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Long-Acting</strong><br>(Glargine, Detemir)</td>
+                        <td>2-4 hr</td>
+                        <td>Minimal</td>
+                        <td>Up to 24 hr</td>
+                        <td>Do NOT mix; basal insulin</td>
+                    </tr>
+                </table>
+
+                <div class="nursing-box">
+                    <h4>💉 Insulin Administration Tips</h4>
+                    <ul>
+                        <li><strong>Mixing:</strong> "Clear before Cloudy" (Regular before NPH)</li>
+                        <li><strong>Site rotation:</strong> Abdomen (fastest), thigh, arm, buttocks</li>
+                        <li><strong>Storage:</strong> Refrigerate unopened; room temp once opened</li>
+                        <li><strong>Timing:</strong> Rapid/short-acting with meals; long-acting anytime (consistent)</li>
+                    </ul>
+                </div>
+
+                <h3>🦶 Diabetic Foot Care</h3>
+                <div class="nursing-box">
+                    <h4>Education Essentials</h4>
+                    <ul>
+                        <li>Inspect feet DAILY (use mirror if needed)</li>
+                        <li>NEVER walk barefoot</li>
+                        <li>Wear proper-fitting shoes</li>
+                        <li>Wash feet daily with lukewarm water; dry thoroughly (esp. between toes)</li>
+                        <li>Moisturize (NOT between toes)</li>
+                        <li>Cut toenails straight across</li>
+                        <li>Report any wounds, blisters, redness, swelling immediately</li>
+                        <li>Annual foot exams by provider</li>
+                    </ul>
+                </div>
+
+                <h3>👁️ Complications</h3>
+                <div class="key-points">
+                    <ul>
+                        <li><strong>Retinopathy:</strong> Leading cause of blindness (annual eye exams!)</li>
+                        <li><strong>Nephropathy:</strong> Kidney damage (monitor urine protein, creatinine)</li>
+                        <li><strong>Neuropathy:</strong> Nerve damage (peripheral & autonomic)</li>
+                        <li><strong>Cardiovascular disease:</strong> #1 cause of death in diabetics</li>
+                        <li><strong>Poor wound healing:</strong> Increased infection risk</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- NCLEX QUIZ TAB -->
+        <div id="quiz" class="tab-content">
+            <div class="quiz-section">
+                <h2><span class="emoji-large">✅</span>NCLEX-Style Practice Questions</h2>
+
+                <!-- Question 1 -->
+                <div class="question">
+                    <h4>Question 1:</h4>
+                    <p>A patient is admitted with suspected hypopituitarism. Which clinical manifestation would the nurse most likely assess?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 1)">A. Hypertension</div>
+                        <div class="option" onclick="checkAnswer(this, false, 1)">B. Polyuria</div>
+                        <div class="option" onclick="checkAnswer(this, false, 1)">C. Diarrhea</div>
+                        <div class="option" onclick="checkAnswer(this, true, 1)">D. Hypotension</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(1)">Show Rationale</button>
+                    <div class="rationale" id="rationale1">
+                        <strong>Answer: D - Hypotension</strong><br>
+                        <strong>Rationale:</strong> Hypotension and tachycardia develop secondary to decreased secretion of ACTH leading to decreased secretion of glucocorticoid and mineralocorticoid, resulting in sodium and water loss. This causes fluid volume deficit and cardiovascular compromise.
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question">
+                    <h4>Question 2:</h4>
+                    <p>After a transsphenoidal hypophysectomy, which intervention should the nurse implement?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 2)">A. Offer clear fluids once alert and awake</div>
+                        <div class="option" onclick="checkAnswer(this, true, 2)">B. Administer humidified oxygen via face tent</div>
+                        <div class="option" onclick="checkAnswer(this, false, 2)">C. Maintain head of bed flat</div>
+                        <div class="option" onclick="checkAnswer(this, false, 2)">D. Apply lip balm PRN</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(2)">Show Rationale</button>
+                    <div class="rationale" id="rationale2">
+                        <strong>Answer: B - Administer humidified oxygen via face tent</strong><br>
+                        <strong>Rationale:</strong> After transsphenoidal hypophysectomy, the patient has nasal packing making breathing through the nose ineffective. Supplemental oxygen and humidity are administered via a face tent, NOT nasal cannula. The HOB should be elevated 45-60°, not flat.
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question">
+                    <h4>Question 3:</h4>
+                    <p>The nurse correlates which laboratory value as an indication that desmopressin (DDAVP) is effective in treating diabetes insipidus?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, true, 3)">A. Serum sodium of 140 mEq/L</div>
+                        <div class="option" onclick="checkAnswer(this, false, 3)">B. Serum osmolality of 305 mOsm/kg</div>
+                        <div class="option" onclick="checkAnswer(this, false, 3)">C. Urine specific gravity of 1.004</div>
+                        <div class="option" onclick="checkAnswer(this, false, 3)">D. Serum hematocrit of 48%</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(3)">Show Rationale</button>
+                    <div class="rationale" id="rationale3">
+                        <strong>Answer: A - Serum sodium of 140 mEq/L</strong><br>
+                        <strong>Rationale:</strong> Patients with DI are at risk for elevated serum sodium levels due to water loss. With administration of desmopressin, serum sodium levels should normalize (135-145 mEq/L) as diuresis decreases. The other values indicate the medication is NOT working effectively.
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question">
+                    <h4>Question 4:</h4>
+                    <p>The nurse correlates which finding to a diagnosis of SIADH?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 4)">A. Polyuria</div>
+                        <div class="option" onclick="checkAnswer(this, false, 4)">B. Polyphagia</div>
+                        <div class="option" onclick="checkAnswer(this, true, 4)">C. Decreased urine output</div>
+                        <div class="option" onclick="checkAnswer(this, false, 4)">D. Glucosuria</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(4)">Show Rationale</button>
+                    <div class="rationale" id="rationale4">
+                        <strong>Answer: C - Decreased urine output</strong><br>
+                        <strong>Rationale:</strong> SIADH is characterized by increased secretion of ADH leading to water reabsorption, decreased urine output, and dilutional hyponatremia. Polyuria is seen in DI, not SIADH. Polyphagia and glucosuria are manifestations of diabetes mellitus.
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question">
+                    <h4>Question 5:</h4>
+                    <p>The nurse monitors the patient with SIADH for which complication secondary to a serum sodium level of 120 mEq/L?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 5)">A. Hypotension</div>
+                        <div class="option" onclick="checkAnswer(this, false, 5)">B. Hyperglycemia</div>
+                        <div class="option" onclick="checkAnswer(this, true, 5)">C. Seizures</div>
+                        <div class="option" onclick="checkAnswer(this, false, 5)">D. Bradycardia</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(5)">Show Rationale</button>
+                    <div class="rationale" id="rationale5">
+                        <strong>Answer: C - Seizures</strong><br>
+                        <strong>Rationale:</strong> As serum sodium decreases in SIADH, the patient may have seizures or become comatose, particularly when sodium falls below 120 mEq/L. Neurological signs are related to osmotic fluid shifts in the brain leading to cerebral edema and increased ICP.
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="question">
+                    <h4>Question 6:</h4>
+                    <p>Which patient is at greatest risk for developing Addison's disease?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 6)">A. A 19-year-old male</div>
+                        <div class="option" onclick="checkAnswer(this, true, 6)">B. A 35-year-old female</div>
+                        <div class="option" onclick="checkAnswer(this, false, 6)">C. A 45-year-old male</div>
+                        <div class="option" onclick="checkAnswer(this, false, 6)">D. An 80-year-old female</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(6)">Show Rationale</button>
+                    <div class="rationale" id="rationale6">
+                        <strong>Answer: B - A 35-year-old female</strong><br>
+                        <strong>Rationale:</strong> Females are most often affected by adrenal insufficiency, with peak incidence in people aged 30-50 years. Addison's disease is more common in women than men.
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="question">
+                    <h4>Question 7:</h4>
+                    <p>The nurse correlates which clinical manifestation to the pathophysiology of adrenal insufficiency?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 7)">A. Heat intolerance</div>
+                        <div class="option" onclick="checkAnswer(this, false, 7)">B. Weight gain</div>
+                        <div class="option" onclick="checkAnswer(this, false, 7)">C. Peripheral edema</div>
+                        <div class="option" onclick="checkAnswer(this, true, 7)">D. Hypoglycemia</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(7)">Show Rationale</button>
+                    <div class="rationale" id="rationale7">
+                        <strong>Answer: D - Hypoglycemia</strong><br>
+                        <strong>Rationale:</strong> Decreased cortisol and aldosterone leads to hypoglycemia and hyperkalemia. Other manifestations include weakness, weight LOSS, fatigue, nausea, abdominal pain, and hyperpigmentation. Heat intolerance, weight gain, and peripheral edema are not associated with adrenal insufficiency.
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="question">
+                    <h4>Question 8:</h4>
+                    <p>A patient with Addison's disease is at risk for which life-threatening complication?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, true, 8)">A. Hypovolemia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 8)">B. Hypernatremia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 8)">C. Hypothermia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 8)">D. Hyperglycemia</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(8)">Show Rationale</button>
+                    <div class="rationale" id="rationale8">
+                        <strong>Answer: A - Hypovolemia</strong><br>
+                        <strong>Rationale:</strong> Addisonian crisis leads to severe hypovolemia and hypotension due to sodium and fluid loss. This can result in circulatory collapse. The condition causes HYPOnatremia (not hypernatremia) and HYPOglycemia (not hyperglycemia).
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="question">
+                    <h4>Question 9:</h4>
+                    <p>The nurse monitors calcium levels closely in a patient taking digoxin because hypocalcemia may lead to which complication?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 9)">A. Elevated heart rate</div>
+                        <div class="option" onclick="checkAnswer(this, true, 9)">B. Dysrhythmias</div>
+                        <div class="option" onclick="checkAnswer(this, false, 9)">C. Increased cardiac contractility</div>
+                        <div class="option" onclick="checkAnswer(this, false, 9)">D. Hypertension</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(9)">Show Rationale</button>
+                    <div class="rationale" id="rationale9">
+                        <strong>Answer: B - Dysrhythmias</strong><br>
+                        <strong>Rationale:</strong> Decreased calcium levels cause QT prolongation, resistance to digitalis (loss of inotropic effect), hypotension, and cardiac dysrhythmias. Calcium is required for contractility, so hypocalcemia DECREASES (not increases) contractility.
+                    </div>
+                </div>
+
+                <!-- Question 10 -->
+                <div class="question">
+                    <h4>Question 10:</h4>
+                    <p>The nurse correlates a positive Chvostek's sign to hyposecretion of which hormone?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 10)">A. Thyroxine (T4)</div>
+                        <div class="option" onclick="checkAnswer(this, false, 10)">B. Thyrocalcitonin</div>
+                        <div class="option" onclick="checkAnswer(this, true, 10)">C. Parathyroid hormone (PTH)</div>
+                        <div class="option" onclick="checkAnswer(this, false, 10)">D. Triiodothyronine (T3)</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(10)">Show Rationale</button>
+                    <div class="rationale" id="rationale10">
+                        <strong>Answer: C - Parathyroid hormone (PTH)</strong><br>
+                        <strong>Rationale:</strong> Low PTH causes low serum calcium, which leads to positive Chvostek's and Trousseau's signs. This results from decreased calcium at the neuromuscular junction, allowing enhanced nerve transmission and muscle irritability.
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="question">
+                    <h4>Question 11:</h4>
+                    <p>The nurse correlates which clinical manifestation to the pathophysiology of hypothyroidism?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, true, 11)">A. Cold intolerance</div>
+                        <div class="option" onclick="checkAnswer(this, false, 11)">B. Weight loss</div>
+                        <div class="option" onclick="checkAnswer(this, false, 11)">C. Insomnia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 11)">D. Diarrhea</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(11)">Show Rationale</button>
+                    <div class="rationale" id="rationale11">
+                        <strong>Answer: A - Cold intolerance</strong><br>
+                        <strong>Rationale:</strong> Hypothyroidism leads to decreased metabolic activity causing fatigue, weight GAIN, generalized weakness, cold intolerance, and hypersensitivity to narcotics/hypnotics. Weight loss, insomnia, and diarrhea are associated with HYPERthyroidism.
+                    </div>
+                </div>
+
+                <!-- Question 12 -->
+                <div class="question">
+                    <h4>Question 12:</h4>
+                    <p>The patient experiencing thyroid storm is ordered beta-adrenergic blockers. The nurse monitors for which therapeutic effect?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 12)">A. Increased respiratory rate</div>
+                        <div class="option" onclick="checkAnswer(this, false, 12)">B. Increased appetite</div>
+                        <div class="option" onclick="checkAnswer(this, true, 12)">C. Decreased heart rate</div>
+                        <div class="option" onclick="checkAnswer(this, false, 12)">D. Decreased bowel sounds</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(12)">Show Rationale</button>
+                    <div class="rationale" id="rationale12">
+                        <strong>Answer: C - Decreased heart rate</strong><br>
+                        <strong>Rationale:</strong> Beta-adrenergic blockers decrease heart rate and blood pressure by blocking catecholamine access to receptor sites. This controls the cardiovascular symptoms of thyroid storm including tachycardia and hypertension.
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="question">
+                    <h4>Question 13:</h4>
+                    <p>Which assessment maneuver is contraindicated in a patient suspected of having pheochromocytoma?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 13)">A. Having the patient touch chin to chest</div>
+                        <div class="option" onclick="checkAnswer(this, false, 13)">B. Inflating the blood pressure cuff above 200 mm Hg</div>
+                        <div class="option" onclick="checkAnswer(this, false, 13)">C. Attempting to dorsiflex the feet</div>
+                        <div class="option" onclick="checkAnswer(this, true, 13)">D. Palpating the abdomen</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(13)">Show Rationale</button>
+                    <div class="rationale" id="rationale13">
+                        <strong>Answer: D - Palpating the abdomen</strong><br>
+                        <strong>Rationale:</strong> Pheochromocytomas are highly vascular catecholamine-secreting tumors. Because of excessive epinephrine/norepinephrine secretion, they can precipitate life-threatening hypertensive crisis or cardiac arrhythmias. Palpation of the abdomen is avoided to decrease risk of triggering a hypertensive crisis.
+                    </div>
+                </div>
+
+                <!-- Question 14 -->
+                <div class="question">
+                    <h4>Question 14:</h4>
+                    <p>The nursing diagnosis "acute pain related to ureteral pressure and obstruction secondary to calcium-containing renal stones" is most appropriate for a patient with which endocrine disorder?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, false, 14)">A. Hypothyroidism</div>
+                        <div class="option" onclick="checkAnswer(this, false, 14)">B. Hypoparathyroidism</div>
+                        <div class="option" onclick="checkAnswer(this, false, 14)">C. Hyperthyroidism</div>
+                        <div class="option" onclick="checkAnswer(this, true, 14)">D. Hyperparathyroidism</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(14)">Show Rationale</button>
+                    <div class="rationale" id="rationale14">
+                        <strong>Answer: D - Hyperparathyroidism</strong><br>
+                        <strong>Rationale:</strong> Hyperparathyroidism causes hypercalcemia and hypercalciuria leading to development of renal stones ("stones, bones, groans, moans"). These stones can cause severe pain and lead to obstruction and kidney damage.
+                    </div>
+                </div>
+
+                <!-- Question 15 -->
+                <div class="question">
+                    <h4>Question 15:</h4>
+                    <p>The nurse prioritizes which nursing diagnosis in a patient after partial parathyroidectomy?</p>
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(this, true, 15)">A. Risk for ineffective airway clearance related to hypocalcemia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 15)">B. Risk for ineffective breathing pattern related to hypercalcemia</div>
+                        <div class="option" onclick="checkAnswer(this, false, 15)">C. Risk for hyperventilation related to hypersecretion of T3</div>
+                        <div class="option" onclick="checkAnswer(this, false, 15)">D. Risk for airway compromise related to insufficient iodine stores</div>
+                    </div>
+                    <button class="show-answer-btn" onclick="showRationale(15)">Show Rationale</button>
+                    <div class="rationale" id="rationale15">
+                        <strong>Answer: A - Risk for ineffective airway clearance related to hypocalcemia</strong><br>
+                        <strong>Rationale:</strong> Laryngospasm may develop secondary to hypocalcemia when parathyroid glands are removed. With this laryngeal spasm, intubation is extremely difficult and the patient may require emergency tracheotomy. This is the priority airway concern post-parathyroidectomy.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tabbuttons;
+            
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            
+            tabbuttons = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tabbuttons.length; i++) {
+                tabbuttons[i].classList.remove("active");
+            }
+            
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        function checkAnswer(element, isCorrect, questionNum) {
+            // Get all options for this question
+            var options = element.parentElement.children;
+            
+            // Remove any previous selections
+            for (var i = 0; i < options.length; i++) {
+                options[i].classList.remove('correct', 'incorrect');
+            }
+            
+            // Mark selected answer
+            if (isCorrect) {
+                element.classList.add('correct');
+            } else {
+                element.classList.add('incorrect');
+                // Also highlight the correct answer
+                for (var i = 0; i < options.length; i++) {
+                    if (options[i].onclick.toString().includes('true')) {
+                        options[i].classList.add('correct');
+                    }
+                }
+            }
+        }
+
+        function showRationale(questionNum) {
+            var rationale = document.getElementById('rationale' + questionNum);
+            rationale.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
